@@ -1,0 +1,232 @@
+{
+  "surveyConfig": {
+    "title": "Interview Experience Feedback",
+    "subtitle": "Thank you for using our service! Please take 2-3 minutes to complete this survey and help us improve.",
+    "version": "1.0.1"
+  },
+  "sections": [
+    {
+      "id": "overall",
+      "title": "Overall Rating",
+      "questions": [
+        {
+          "id": "q1_csat",
+          "type": "star_rating",
+          "required": true,
+          "question": "Overall, how satisfied are you with this mock interview experience?",
+          "maxStars": 5,
+          "labels": {
+            "1": "Very Satisfied",
+            "2": "Satisfied",
+            "3": "Neutral",
+            "4": "Dissatisfied",
+            "5": "Very Dissatisfied"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai_quality",
+      "title": "AI Content Quality",
+      "questions": [
+        {
+          "id": "q2_question_relevance",
+          "type": "rating",
+          "required": true,
+          "question": "How relevant were the interview questions to your target position?",
+          "options": [
+            { "value": 1, "label": "Extremely relevant" },
+            { "value": 2, "label": "Very relevant" },
+            { "value": 3, "label": "Moderately relevant" },
+            { "value": 4, "label": "Slightly relevant" },
+            { "value": 5, "label": "Not relevant at all" }
+          ]
+        },
+        {
+          "id": "q3_scoring_fairness",
+          "type": "rating",
+          "required": true,
+          "question": "How fair and reasonable was the AI's scoring of your answers?",
+          "options": [
+            { "value": 1, "label": "Very fair and accurate" },
+            { "value": 2, "label": "Fairly reasonable" },
+            { "value": 3, "label": "Neutral" },
+            { "value": 4, "label": "Somewhat unfair" },
+            { "value": 5, "label": "Very unfair" }
+          ]
+        },
+        {
+          "id": "q4_suggestion_helpfulness",
+          "type": "rating",
+          "required": true,
+          "question": "How helpful were the AI's improvement suggestions?",
+          "options": [
+            { "value": 1, "label": "Extremely helpful" },
+            { "value": 2, "label": "Very helpful" },
+            { "value": 3, "label": "Moderately helpful" },
+            { "value": 4, "label": "Slightly helpful" },
+            { "value": 5, "label": "Not helpful at all" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "digital_human",
+      "title": "Digital Human Interaction",
+      "questions": [
+        {
+          "id": "q5_digital_human_naturalness",
+          "type": "rating",
+          "required": true,
+          "question": "How natural was the digital human interviewer? (appearance, expressions, movements)",
+          "options": [
+            { "value": 1, "label": "Very natural and realistic" },
+            { "value": 2, "label": "Fairly natural" },
+            { "value": 3, "label": "Neutral" },
+            { "value": 4, "label": "Somewhat unnatural" },
+            { "value": 5, "label": "Very unnatural" }
+          ]
+        },
+        {
+          "id": "q6_voice_clarity",
+          "type": "rating",
+          "required": true,
+          "question": "How clear and understandable was the digital human's voice?",
+          "options": [
+            { "value": 1, "label": "Very clear and fluent" },
+            { "value": 2, "label": "Fairly clear" },
+            { "value": 3, "label": "Neutral" },
+            { "value": 4, "label": "Somewhat unclear" },
+            { "value": 5, "label": "Very unclear" }
+          ]
+        },
+        {
+          "id": "q7_realism",
+          "type": "rating",
+          "required": true,
+          "question": "How similar was this mock interview to a real interview?",
+          "options": [
+            { "value": 1, "label": "Very close to real interview" },
+            { "value": 2, "label": "Quite similar" },
+            { "value": 3, "label": "Somewhat similar" },
+            { "value": 4, "label": "Slightly similar" },
+            { "value": 5, "label": "Not similar at all" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "title": "Technical & Usability",
+      "questions": [
+        {
+          "id": "q8_technical_issues",
+          "type": "multiselect",
+          "required": true,
+          "question": "Did you experience any technical issues during the interview?",
+          "options": [
+            { "value": "none", "label": "No issues encountered" },
+            { "value": "video_lag", "label": "Video lag / choppy display" },
+            { "value": "audio_issues", "label": "Audio interruptions / unclear sound" },
+            { "value": "stt_inaccurate", "label": "Speech recognition inaccuracies" },
+            { "value": "slow_loading", "label": "Slow page loading" },
+            { "value": "connection_failed", "label": "Digital human connection failed" },
+            { "value": "other", "label": "Other issues" }
+          ]
+        },
+        {
+          "id": "q8_other_issue",
+          "type": "text",
+          "required": false,
+          "question": "If you selected 'Other issues', please describe:",
+          "placeholder": "Please describe the issue you encountered...",
+          "maxLength": 200,
+          "conditionalOn": {
+            "questionId": "q8_technical_issues",
+            "containsValue": "other"
+          }
+        },
+        {
+          "id": "q9_usability",
+          "type": "rating",
+          "required": true,
+          "question": "How easy was the interface to use and navigate?",
+          "options": [
+            { "value": 1, "label": "Very easy and intuitive" },
+            { "value": 2, "label": "Fairly easy" },
+            { "value": 3, "label": "Neutral" },
+            { "value": 4, "label": "Somewhat difficult" },
+            { "value": 5, "label": "Very difficult" }
+          ]
+        },
+        {
+          "id": "q10_loading_speed",
+          "type": "rating",
+          "required": true,
+          "question": "How acceptable was the waiting time (question generation, loading, etc.)?",
+          "options": [
+            { "value": 1, "label": "Very fast" },
+            { "value": 2, "label": "Fairly fast" },
+            { "value": 3, "label": "Acceptable" },
+            { "value": 4, "label": "Too long" },
+            { "value": 5, "label": "Unacceptable" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "learning_value",
+      "title": "Learning Value",
+      "questions": [
+        {
+          "id": "q11_confidence_boost",
+          "type": "rating",
+          "required": true,
+          "question": "After using this product, has your confidence for interviews improved?",
+          "options": [
+            { "value": 1, "label": "Significant improvement" },
+            { "value": 2, "label": "Noticeable improvement" },
+            { "value": 3, "label": "Some improvement" },
+            { "value": 4, "label": "Minimal improvement" },
+            { "value": 5, "label": "Not at all" }
+          ]
+        },
+        {
+          "id": "q12_reuse_intention",
+          "type": "rating",
+          "required": true,
+          "question": "Would you use this product again to prepare for future interviews?",
+          "options": [
+            { "value": 1, "label": "Definitely yes" },
+            { "value": 2, "label": "Probably yes" },
+            { "value": 3, "label": "Not sure" },
+            { "value": 4, "label": "Probably not" },
+            { "value": 5, "label": "Definitely not" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open_feedback",
+      "title": "Open Feedback",
+      "questions": [
+        {
+          "id": "q13_favorite_aspects",
+          "type": "textarea",
+          "required": false,
+          "question": "What did you like most about this product?",
+          "placeholder": "e.g., digital human interviewer, AI feedback, question quality...",
+          "maxLength": 500
+        },
+        {
+          "id": "q14_suggestions",
+          "type": "textarea",
+          "required": false,
+          "question": "What suggestions do you have for improving the product or features you'd like to see?",
+          "placeholder": "Your feedback is very valuable to us...",
+          "maxLength": 500
+        }
+      ]
+    }
+  ]
+}
